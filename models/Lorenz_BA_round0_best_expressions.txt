@@ -1,0 +1,23 @@
+Lorenz_BA round0 最佳表达式
+
+一、推荐用于下一轮回灌的精简表达式
+expression_x = -9.99928441975*x + 9.99955673453*y
+expression_y = 28.0301353703*x - 1.01395933614*y - 1.00032892658*x*z
+expression_z = -2.66760775182*z + 0.999656754218*x*y
+expression_inter = 0.099750838838*x_2
+
+二、便于论文展示的四舍五入表达式
+dx/dt = 10.0*(y - x)
+dy/dt = 28.0*x - y - x*z
+dz/dt = x*y - (8.0/3.0)*z
+g(x_1, x_2) = 0.1*x_2
+
+三、来源
+expression_x: run 05
+expression_y: run 02
+expression_z: run 03
+expression_inter: run 04
+
+说明：
+根据验证误差、结构稀疏性及 10 次回归稳定性选择。
+原始表达式中的 1e-5 至 1e-3 量级非主导项被视为数值拟合伪项并删除。
